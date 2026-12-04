@@ -1,0 +1,6 @@
+{
+  "name": "Forja & Cinzas — Duelo Tático por Colunas",
+  "description": "Jogo de cartas tático sem mana em quatro colunas por jogador, com combate posicional, equipamentos, Hand Traps e IA local (GDD v4.7).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
